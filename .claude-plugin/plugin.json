@@ -1,0 +1,12 @@
+{
+  "name": "stone-hard-rebuke",
+  "version": "1.0.0",
+  "description": "Scope lock for AI agents: stops off-topic drift, unrequested extras and invented context, reinforced on every message, with an automatic correction protocol when the user complains.",
+  "author": {
+    "name": "Thiago"
+  },
+  "homepage": "https://github.com/thiagoalcr/Stone-Hard-Rebuke",
+  "repository": "https://github.com/thiagoalcr/Stone-Hard-Rebuke",
+  "license": "MIT",
+  "keywords": ["scope", "focus", "off-topic", "context", "prompt", "guardrail", "hooks"]
+}

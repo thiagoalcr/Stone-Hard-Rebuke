@@ -1,0 +1,17 @@
+{
+  "name": "stone-hard-rebuke",
+  "owner": {
+    "name": "Thiago",
+    "url": "https://github.com/thiagoalcr"
+  },
+  "metadata": {
+    "description": "Scope lock for AI agents: keeps answers on the topic you asked for."
+  },
+  "plugins": [
+    {
+      "name": "stone-hard-rebuke",
+      "source": "./",
+      "description": "Scope lock for AI agents: no off-topic drift, no unrequested extras, automatic correction on complaint."
+    }
+  ]
+}
